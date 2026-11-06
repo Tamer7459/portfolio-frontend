@@ -10,7 +10,7 @@ interface TypewriterProps {
 
 const defaultTexts = [
     'Crafting digital experiences with precision and creativity',
-    'Software Engineer & Programming Mentor',
+    'Software Engineer, Mentor & AI Automation',
     'Building the future, one commit at a time'
 ]
 

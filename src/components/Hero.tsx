@@ -217,8 +217,8 @@ export default function Hero({ profile }: { profile: Profile }) {
 
                 <Typewriter
                     texts={[
-                        'Software Engineer & Mentor · Web, Mobile & Desktop',
-                        'Building & teaching web, mobile & desktop apps',
+                        'Software Engineer, Mentor & AI Automation',
+                        'Building web, mobile, desktop & AI workflows',
                         '28+ REST API endpoints · Multi-role access control',
                         'Cybersecurity · Kali Linux · Scientific Research'
                     ]}

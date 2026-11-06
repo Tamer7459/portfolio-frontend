@@ -35,7 +35,7 @@ export interface Project {
 
 export const profile: Profile = {
     name: 'Bali Abdelkouddous',
-    role: 'Software Engineer & Mentor · Web, Mobile & Desktop',
+    role: 'Software Engineer, Mentor & AI Automation',
     bio: 'Abdelkouddous Baali is a self-taught software engineer and programming mentor based in Algeria. He builds production-grade web, mobile, and desktop applications using React, Laravel 10, PostgreSQL, Docker, and most major web technologies, with hands-on deployment experience on Vercel and Render.com.\n\nHis most notable project is GFR — a full-stack academic networking platform with 28+ REST API endpoints and multi-role access control, which won 1st place at a competitive hackathon. He also conceptualized ProDZ, a startup targeting Algeria\'s service provider market.\n\nBeyond building software, he teaches programming across all fields — web, mobile, and desktop — helping beginners grow into confident developers through practical, project-based learning. He also combines a serious interest in cybersecurity (Kali Linux, Metasploit, web security) with academic research, and aims long-term to specialize in scientific research and pursue postgraduate studies in Italy.',
     photo_url: 'https://res.cloudinary.com/dme6jhgkm/image/upload/v1791320988/myphoto_fbiubg.jpg',
     cv_url: 'https://drive.google.com/file/d/11-0TC8jBbgAN-OUrh4K11C_1lydzVj5d/view?usp=sharing',

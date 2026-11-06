@@ -601,7 +601,7 @@ export default function About({ profile }: { profile: Profile }) {
                         backgroundClip: 'text'
                     }}
                 >
-                    Software Engineer & Programming Mentor
+                    Software Engineer, Mentor & AI Automation
                 </h2>
                 <p
                     style={{
@@ -611,7 +611,7 @@ export default function About({ profile }: { profile: Profile }) {
                         lineHeight: 1.6
                     }}
                 >
-                    I build elegant, scalable web, mobile & desktop applications — and teach others to do the same, from first line of code to production.
+                    I build elegant, scalable web, mobile & desktop applications, intelligent AI automations — and teach others to do the same.
                 </p>
             </motion.div>
 

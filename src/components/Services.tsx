@@ -1,7 +1,7 @@
 'use client'
 import { useRef, useState, useCallback } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { Zap, Code, Smartphone, Monitor, Database, Rocket, Shield, GraduationCap } from 'lucide-react'
+import { Zap, Code, Smartphone, Monitor, Database, Rocket, Shield, GraduationCap, Cpu } from 'lucide-react'
 
 interface Service {
     icon: React.ReactNode
@@ -75,6 +75,14 @@ const services: Service[] = [
         description:
             'Programming instruction across web, mobile, and desktop — from fundamentals to production-ready skills.',
         tags: ['Web', 'Mobile', 'Desktop', 'Mentorship']
+    },
+    {
+        icon: <Cpu size={20} />,
+        number: '09',
+        title: 'AI Automation & LLMs',
+        description:
+            'Building intelligent automated workflows, LLM agents, and custom AI integrations to streamline business operations.',
+        tags: ['AI Agents', 'LLMs', 'Automation', 'OpenAI', 'Python']
     }
 ]
 
