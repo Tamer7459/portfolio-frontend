@@ -794,6 +794,44 @@ export default function ProjectDetailPage({
                                     View on GitHub
                                 </motion.a>
 
+                                {project.download_url && (
+                                    <motion.a
+                                        href={project.download_url}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`Download ${project.title} for Android`}
+                                        whileHover={{ scale: 1.02, x: 4 }}
+                                        whileTap={{ scale: 0.98 }}
+                                        style={{
+                                            padding: '14px 20px',
+                                            background: 'linear-gradient(135deg, var(--red) 0%, rgba(204, 17, 17, 0.8) 100%)',
+                                            border: '1px solid var(--red)',
+                                            borderRadius: 10,
+                                            color: 'var(--white)',
+                                            textDecoration: 'none',
+                                            fontFamily: "'DM Mono', monospace",
+                                            fontSize: 12,
+                                            fontWeight: 700,
+                                            letterSpacing: 1.2,
+                                            textAlign: 'center',
+                                            textTransform: 'uppercase',
+                                            transition: 'all 0.3s'
+                                        }}
+                                        onMouseEnter={e => {
+                                            e.currentTarget.style.background = 'transparent'
+                                            e.currentTarget.style.color = 'var(--red)'
+                                            e.currentTarget.style.boxShadow = '0 0 35px rgba(204, 17, 17, 0.4)'
+                                        }}
+                                        onMouseLeave={e => {
+                                            e.currentTarget.style.background = 'linear-gradient(135deg, var(--red) 0%, rgba(204, 17, 17, 0.8) 100%)'
+                                            e.currentTarget.style.color = 'var(--white)'
+                                            e.currentTarget.style.boxShadow = 'none'
+                                        }}
+                                    >
+                                        Download Android APK
+                                    </motion.a>
+                                )}
+
                                 {project.live_url && (
                                     <motion.a
                                         href={project.live_url}
