@@ -26,11 +26,12 @@ export interface Project {
     tags: { id: number; name: string }[]
     github_url: string
     live_url: string
+    download_url?: string
     image_url: string | null
     media: ProjectMedia[]
     status: string
     featured: boolean
-    category: 'team' | 'best' | 'simple'
+    category: 'team' | 'best' | 'simple' | 'mobile'
 }
 
 export const profile: Profile = {
@@ -44,7 +45,7 @@ export const profile: Profile = {
     email: 'tamerinale@gmail.com',
     whatsapp: '+213549964508',
     years_experience: 3,
-    projects_count: 18,
+    projects_count: 19,
     skills: []
 }
 
@@ -618,6 +619,28 @@ export const projects: Project[] = [
             { type: 'image', url: '/projects/Prayer-Times.png' }
         ],
         status: 'live',
+        featured: true
+    },
+    {
+        id: 19,
+        title: 'Fit-Boubaker Fitness',
+        category: 'mobile',
+        subtitle: 'Gym & Fitness Club Management App (Flutter, Android)',
+        description: 'Fit-Boubaker Fitness is an Android app for managing a gym and fitness club. Built with Flutter, it provides a multilingual Arabic, French, and English interface for member management, sessions and attendance, revenue tracking, and operational alerts.\n\nThe app combines Supabase for its PostgreSQL-backed data and row-level security, Firebase Authentication and notifications, and a local SQLite cache with automatic synchronization. The latest Android APK is available from the project release.',
+        tags: [
+            { id: 65, name: 'Flutter' },
+            { id: 66, name: 'Dart' },
+            { id: 67, name: 'Supabase' },
+            { id: 68, name: 'Firebase' }
+        ],
+        github_url: 'https://github.com/Tamer7459/Fit-Boubaker-Fitness',
+        live_url: '',
+        download_url: 'https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/latest/download/Fit-Boubaker.Fitness.apk',
+        image_url: '/projects/fit-boubaker-fitness.png',
+        media: [
+            { type: 'image', url: '/projects/fit-boubaker-fitness.png' }
+        ],
+        status: 'available',
         featured: true
     }
 ]

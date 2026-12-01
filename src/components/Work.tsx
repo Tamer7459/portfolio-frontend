@@ -29,8 +29,15 @@ const workCategories = [
         emptyNote: ''
     },
     {
+        key: 'mobile',
+        tag: '002-C · Mobile Apps',
+        title: 'Mobile Applications',
+        hint: 'Android & cross-platform apps',
+        emptyNote: ''
+    },
+    {
         key: 'simple',
-        tag: '002-C · Simple Works',
+        tag: '002-D · Simple Works',
         title: 'Small Builds & Experiments',
         hint: 'Practice pieces & utilities',
         emptyNote: ''
@@ -435,6 +442,44 @@ function ProjectCard({
                         >
                             GitHub
                         </motion.a>
+
+                        {project.download_url && (
+                            <motion.a
+                                href={project.download_url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label={`Download ${project.title} for Android`}
+                                whileHover={{ scale: 1.03 }}
+                                whileTap={{ scale: 0.96 }}
+                                style={{
+                                    flex: 1,
+                                    padding: '11px 14px',
+                                    background: 'var(--red)',
+                                    border: '1px solid var(--red)',
+                                    borderRadius: 8,
+                                    color: 'var(--white)',
+                                    fontFamily: "'DM Mono', monospace",
+                                    fontSize: 10,
+                                    fontWeight: 600,
+                                    letterSpacing: 1,
+                                    textDecoration: 'none',
+                                    textAlign: 'center',
+                                    textTransform: 'uppercase',
+                                    transition: 'all 0.3s'
+                                }}
+                                onMouseEnter={e => {
+                                    e.currentTarget.style.background = 'transparent'
+                                    e.currentTarget.style.color = 'var(--red)'
+                                }}
+                                onMouseLeave={e => {
+                                    e.currentTarget.style.background = 'var(--red)'
+                                    e.currentTarget.style.color = 'var(--white)'
+                                }}
+                                onClick={event => event.stopPropagation()}
+                            >
+                                Download APK
+                            </motion.a>
+                        )}
 
                         {liveUrl !== '#' && (
                             <motion.a
